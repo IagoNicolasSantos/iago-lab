@@ -1,0 +1,367 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iago N. S. Schwarz | Technical Journal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['Fira Code', 'monospace'],
+                    },
+                    colors: {
+                        cyber: {
+                            bg: '#0a0f1d',
+                            card: '#0f172a',
+                            border: '#1e293b',
+                            cyan: '#06b6d4',
+                            magenta: '#d946ef',
+                            teal: '#14b8a6',
+                            yellow: '#f59e0b',
+                            red: '#ef4444'
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="text-slate-200 font-sans min-h-screen flex flex-col selection:bg-cyan-500 selection:text-black">
+
+    <header class="border-b border-slate-800 bg-slate-950/80 backdrop-blur sticky top-0 z-50 px-4 py-3">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <div class="flex items-center gap-3">
+                <span class="font-mono text-cyan-400 font-bold text-lg tracking-wider">&lt;IAGO.LAB / JOURNAL&gt;</span>
+                <span class="h-2 w-2 rounded-full bg-emerald-500 animate-pulse"></span>
+            </div>
+            
+            <nav class="flex flex-wrap items-center gap-6 text-sm font-mono text-slate-400">
+                <a href="#networks" class="hover:text-cyan-400 transition-colors">NETWORKS</a>
+                <a href="#databases" class="hover:text-teal-400 transition-colors">DATABASE MODELS</a>
+                <a href="#dev" class="hover:text-magenta-400 transition-colors">DEV BUILDS</a>
+                <a href="#security" class="hover:text-yellow-400 transition-colors">SECURITY LAB</a>
+            </nav>
+        </div>
+    </header>
+
+    <div class="bg-slate-900/60 border-b border-slate-800/50 py-2 px-4 text-xs font-mono text-slate-400">
+        <div class="max-w-7xl mx-auto flex flex-wrap justify-between gap-2">
+            <div>
+                <span class="text-slate-500">ENGINEER:</span> IAGO N. S. SCHWARZ
+            </div>
+            <div class="flex gap-4">
+                <span><span class="text-emerald-500">●</span> STATUS: ACTIVE</span>
+                <span><span class="text-cyan-500">●</span> DATA STREAM: ENCRYPTED</span>
+                <span><span class="text-magenta-500">●</span> MODULES: DOCUMENTED</span>
+            </div>
+        </div>
+    </div>
+
+    <main class="flex-grow max-w-7xl w-full mx-auto px-4 py-8">
+        
+        <section class="mb-10 p-6 bg-slate-900/40 rounded-xl border border-slate-800/80 backdrop-blur">
+            <div class="flex flex-col md:flex-row items-center gap-6">
+                <div class="p-4 bg-cyan-500/10 rounded-lg text-cyan-400 border border-cyan-500/20">
+                    <i class="fa-solid fa-microchip fa-3x"></i>
+                </div>
+                <div>
+                    <h1 class="text-2xl md:text-3xl font-bold tracking-tight text-white mb-2">
+                        IAGO NICOLAS SANTOS SCHWARZ
+                    </h1>
+                    <p class="text-slate-400 leading-relaxed text-sm md:text-base">
+                        Bem-vindo ao meu terminal de engenharia. Aqui você não encontrará apenas descrições teóricas, mas sim as aplicações práticas das minhas principais áreas de estudo: redes complexas, infraestrutura, governança de dados e desenvolvimento seguro de aplicações interativas. Explore os quadrantes operacionais abaixo para interagir com cada sistema.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+
+            <section id="networks" class="bg-slate-950/80 border border-slate-800 rounded-xl overflow-hidden glow-cyan flex flex-col h-[520px]">
+                <div class="bg-slate-900 px-4 py-3 border-b border-slate-800 flex justify-between items-center">
+                    <div class="flex items-center gap-2 font-mono text-cyan-400 text-xs font-semibold">
+                        <i class="fa-solid fa-network-wired"></i>
+                        <span>[01] NETWORKS / VIRTUALIZATION</span>
+                    </div>
+                    <div class="flex gap-1.5">
+                        <span class="w-2.5 h-2.5 rounded-full bg-cyan-500/30"></span>
+                        <span class="w-2.5 h-2.5 rounded-full bg-cyan-500"></span>
+                    </div>
+                </div>
+
+                <div class="p-6 flex-grow flex flex-col justify-between overflow-y-auto">
+                    <div class="bg-slate-900/60 p-4 rounded-lg border border-slate-800/50 mb-4 flex justify-center items-center relative overflow-hidden">
+                        <svg viewBox="0 0 400 180" class="w-full max-w-[360px] h-auto text-slate-400">
+                            <path d="M 200 40 L 90 110 M 200 40 L 310 110 M 90 110 L 200 140 M 310 110 L 200 140" fill="none" stroke="#1e293b" stroke-width="2" />
+                            <path d="M 90 110 L 200 140" fill="none" stroke="#06b6d4" stroke-width="1.5" class="animate-pulse" />
+                            <circle cx="200" cy="40" r="16" fill="#0f172a" stroke="#06b6d4" stroke-width="2"/>
+                            <text x="200" y="44" font-family="monospace" font-size="10" fill="#22d3ee" text-anchor="middle" font-weight="bold">Core</text>
+                            
+                            <rect x="50" y="90" width="80" height="40" rx="4" fill="#0f172a" stroke="#475569" stroke-width="1.5" />
+                            <text x="90" y="108" font-family="monospace" font-size="8" fill="#e2e8f0" text-anchor="middle">Proxmox VE</text>
+                            <text x="90" y="120" font-family="monospace" font-size="7" fill="#64748b" text-anchor="middle">10.0.0.5</text>
+                            
+                            <rect x="270" y="90" width="80" height="40" rx="4" fill="#0f172a" stroke="#475569" stroke-width="1.5" />
+                            <text x="310" y="108" font-family="monospace" font-size="8" fill="#e2e8f0" text-anchor="middle">Docker Host</text>
+                            <text x="310" y="120" font-family="monospace" font-size="7" fill="#64748b" text-anchor="middle">Containers</text>
+
+                            <circle cx="200" cy="140" r="14" fill="#0f172a" stroke="#10b981" stroke-width="2" />
+                            <text x="200" y="144" font-family="monospace" font-size="8" fill="#34d399" text-anchor="middle" font-weight="bold">GW</text>
+                        </svg>
+                        <div class="absolute bottom-2 right-2 text-[10px] font-mono text-cyan-400 bg-cyan-950/40 px-2 py-0.5 rounded border border-cyan-500/20">
+                            Topology: Active
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-4 mb-4">
+                        <div class="p-3 bg-slate-900/50 rounded-lg border border-slate-800">
+                            <div class="text-xs font-mono text-slate-500 mb-1">PROTOCOLS & ROUTING</div>
+                            <div class="text-xs font-semibold text-slate-200">OSPF, BGP, VLAN Segmentation, SDN (OVS)</div>
+                        </div>
+                        <div class="p-3 bg-slate-900/50 rounded-lg border border-slate-800">
+                            <div class="text-xs font-mono text-slate-500 mb-1">VIRTUALIZATION HUB</div>
+                            <div class="text-xs font-semibold text-slate-200">Proxmox VE Cluster, LXC Containers, Docker Engine</div>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-950 p-3 rounded-lg border border-slate-900">
+                        <div class="flex justify-between items-center mb-1 text-[10px] font-mono text-slate-500">
+                            <span>NETWORK TRAFFIC ENGINE / REALTIME DATA</span>
+                            <span id="healthValue" class="text-cyan-400">98.4% Efficiency</span>
+                        </div>
+                        <canvas id="networkChart" class="w-full h-16 bg-slate-950 rounded"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <section id="databases" class="bg-slate-950/80 border border-slate-800 rounded-xl overflow-hidden glow-teal flex flex-col h-[520px]">
+                <div class="bg-slate-900 px-4 py-3 border-b border-slate-800 flex justify-between items-center">
+                    <div class="flex items-center gap-2 font-mono text-teal-400 text-xs font-semibold">
+                        <i class="fa-solid fa-database"></i>
+                        <span>[02] DATABASE / DATA MODELING</span>
+                    </div>
+                    <div class="flex gap-1.5">
+                        <span class="w-2.5 h-2.5 rounded-full bg-teal-500/30"></span>
+                        <span class="w-2.5 h-2.5 rounded-full bg-teal-500"></span>
+                    </div>
+                </div>
+
+                <div class="p-6 flex-grow flex flex-col justify-between overflow-y-auto">
+                    <div class="bg-slate-900/60 p-4 rounded-lg border border-slate-800/50 mb-4 flex flex-col gap-3">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs font-mono text-slate-400"><i class="fa-solid fa-code-fork text-teal-400 mr-1.5"></i> Esquema Relacional de Publicações</span>
+                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-teal-950/40 text-teal-400 border border-teal-500/20">NORMALIZADO 3FN</span>
+                        </div>
+                        
+                        <div class="grid grid-cols-3 gap-2 text-[10px] font-mono">
+                            <div class="p-2 bg-slate-950 rounded border border-slate-800">
+                                <div class="text-teal-400 font-bold border-b border-slate-800 pb-1 mb-1">AUTOR</div>
+                                <div class="text-emerald-400">PK_id_autor</div>
+                                <div>nm_autor</div>
+                                <div>ds_afiliacao</div>
+                            </div>
+                            <div class="p-2 bg-slate-950 rounded border border-teal-800">
+                                <div class="text-teal-400 font-bold border-b border-slate-800 pb-1 mb-1">PUBLICACAO</div>
+                                <div class="text-emerald-400">PK_id_pub</div>
+                                <div>ds_titulo</div>
+                                <div class="text-amber-500">FK_id_autor</div>
+                            </div>
+                            <div class="p-2 bg-slate-950 rounded border border-slate-800">
+                                <div class="text-teal-400 font-bold border-b border-slate-800 pb-1 mb-1">PERIODICO</div>
+                                <div class="text-emerald-400">PK_id_periodico</div>
+                                <div>nm_titulo</div>
+                                <div class="text-amber-500">FK_id_pub</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="bg-slate-950 rounded-lg border border-slate-800 overflow-hidden flex-grow flex flex-col">
+                        <div class="bg-slate-900 px-3 py-1.5 text-xs font-mono text-slate-500 border-b border-slate-800 flex justify-between items-center">
+                            <span>SQL QUERY EDITOR v1.0</span>
+                            <button onclick="runQuery()" class="px-2 py-0.5 bg-teal-600/20 hover:bg-teal-600/40 border border-teal-500/40 text-teal-300 rounded font-bold text-[10px] transition-all">
+                                <i class="fa-solid fa-play mr-1"></i> EXECUTAR QUERY
+                            </button>
+                        </div>
+                        <div class="p-3 font-mono text-xs flex-grow flex flex-col justify-between">
+                            <code class="text-slate-300 leading-relaxed block mb-2">
+                                <span class="text-teal-400">SELECT</span> p.ds_titulo, a.nm_autor, per.nm_titulo <span class="text-teal-400"><br>FROM</span> publicacao p 
+                                <span class="text-teal-400"><br>JOIN</span> autor a <span class="text-teal-400">ON</span> p.FK_id_autor = a.PK_id_autor
+                                <span class="text-teal-400"><br>WHERE</span> a.ds_afiliacao = <span class="text-amber-400">'IFRO'</span>;
+                            </code>
+                            <div id="queryOutput" class="bg-slate-900/40 p-2 rounded border border-slate-800 text-[10px] text-slate-500 h-16 overflow-y-auto">
+                                Clique em "EXECUTAR QUERY" para compilar dados relacionais...
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="dev" class="bg-slate-950/80 border border-slate-800 rounded-xl overflow-hidden glow-magenta flex flex-col h-[520px]">
+                <div class="bg-slate-900 px-4 py-3 border-b border-slate-800 flex justify-between items-center">
+                    <div class="flex items-center gap-2 font-mono text-magenta-400 text-xs font-semibold">
+                        <i class="fa-solid fa-code"></i>
+                        <span>[03] DEV BUILDS / FRONT-END (AUDIO DEVICE PLAYABLE)</span>
+                    </div>
+                    <div class="flex gap-1.5">
+                        <span class="w-2.5 h-2.5 rounded-full bg-magenta-500/30"></span>
+                        <span class="w-2.5 h-2.5 rounded-full bg-magenta-500"></span>
+                    </div>
+                </div>
+
+                <div class="p-6 flex-grow flex flex-col justify-between overflow-y-auto">
+                    <div>
+                        <div class="flex justify-between items-start mb-2">
+                            <div>
+                                <h4 class="font-bold text-white tracking-wide">Bateria Virtual do Shrek</h4>
+                                <span class="text-[10px] font-mono text-slate-500">Audio Synthesis Engine (Interactive)</span>
+                            </div>
+                            <div class="flex gap-2">
+                                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-orange-950/40 text-orange-400 border border-orange-500/20">HTML5</span>
+                                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-blue-950/40 text-blue-400 border border-blue-500/20">CSS3</span>
+                                <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-yellow-950/40 text-yellow-400 border border-yellow-500/20">Vanilla JS</span>
+                            </div>
+                        </div>
+                        <p class="text-xs text-slate-400 mb-4 leading-relaxed">
+                            Um laboratório prático de manipulação intensa de DOM, tratamento nativo de eventos de teclado e controle de API de Áudio do navegador (Web Audio API) para resposta dinâmica.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-800/80 mb-4">
+                        <div class="text-xs font-mono text-slate-500 mb-3 flex justify-between items-center">
+                            <span><i class="fa-solid fa-music text-magenta-400 mr-1.5"></i> TOQUE OU PRESSIONE AS TECLAS</span>
+                            <span class="text-[10px] text-magenta-300">Synth Engine Connected</span>
+                        </div>
+                        
+                        <div class="grid grid-cols-4 gap-3">
+                            <button onclick="playDrums('shrek')" class="bg-slate-950 border border-slate-800 hover:border-magenta-500 active:scale-95 transition-all rounded-lg p-3 flex flex-col items-center gap-1.5 group">
+                                <div class="w-8 h-8 rounded-full bg-magenta-500/10 flex items-center justify-center text-magenta-400 group-hover:bg-magenta-500/20">
+                                    <i class="fa-solid fa-face-laugh"></i>
+                                </div>
+                                <span class="text-[10px] font-bold text-white">SHREK</span>
+                                <kbd class="px-1.5 py-0.5 bg-slate-900 border border-slate-700 text-[8px] font-mono rounded text-slate-400">A</kbd>
+                            </button>
+
+                            <button onclick="playDrums('kick')" class="bg-slate-950 border border-slate-800 hover:border-magenta-500 active:scale-95 transition-all rounded-lg p-3 flex flex-col items-center gap-1.5 group">
+                                <div class="w-8 h-8 rounded-full bg-magenta-500/10 flex items-center justify-center text-magenta-400 group-hover:bg-magenta-500/20">
+                                    <i class="fa-solid fa-drum"></i>
+                                </div>
+                                <span class="text-[10px] font-bold text-white">BUMBO</span>
+                                <kbd class="px-1.5 py-0.5 bg-slate-900 border border-slate-700 text-[8px] font-mono rounded text-slate-400">S</kbd>
+                            </button>
+
+                            <button onclick="playDrums('snare')" class="bg-slate-950 border border-slate-800 hover:border-magenta-500 active:scale-95 transition-all rounded-lg p-3 flex flex-col items-center gap-1.5 group">
+                                <div class="w-8 h-8 rounded-full bg-magenta-500/10 flex items-center justify-center text-magenta-400 group-hover:bg-magenta-500/20">
+                                    <i class="fa-solid fa-gavel"></i>
+                                </div>
+                                <span class="text-[10px] font-bold text-white">CAIXA</span>
+                                <kbd class="px-1.5 py-0.5 bg-slate-900 border border-slate-700 text-[8px] font-mono rounded text-slate-400">D</kbd>
+                            </button>
+
+                            <button onclick="playDrums('hihat')" class="bg-slate-950 border border-slate-800 hover:border-magenta-500 active:scale-95 transition-all rounded-lg p-3 flex flex-col items-center gap-1.5 group">
+                                <div class="w-8 h-8 rounded-full bg-magenta-500/10 flex items-center justify-center text-magenta-400 group-hover:bg-magenta-500/20">
+                                    <i class="fa-solid fa-circle-notch"></i>
+                                </div>
+                                <span class="text-[10px] font-bold text-white">PRATO</span>
+                                <kbd class="px-1.5 py-0.5 bg-slate-900 border border-slate-700 text-[8px] font-mono rounded text-slate-400">F</kbd>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="text-[11px] font-mono text-slate-500 bg-slate-900/20 p-2 rounded border border-slate-800/40">
+                        <span class="text-magenta-400">&gt;_</span> Nota técnica: A renderização utiliza síntese sonora pura via <span class="text-slate-300">Oscillators</span> e <span class="text-slate-300">White Noise buffers</span> nativos do Web Audio API, reduzindo custos de banda a zero e dispensando arquivos de som externos.
+                    </div>
+                </div>
+            </section>
+
+            <section id="security" class="bg-slate-950/80 border border-slate-800 rounded-xl overflow-hidden glow-yellow flex flex-col h-[520px]">
+                <div class="bg-slate-900 px-4 py-3 border-b border-slate-800 flex justify-between items-center">
+                    <div class="flex items-center gap-2 font-mono text-yellow-500 text-xs font-semibold">
+                        <i class="fa-solid fa-shield-halved"></i>
+                        <span>[04] RISK ANALYSIS / CIBERSEGURANÇA (INTERACTIVE SCANNER)</span>
+                    </div>
+                    <div class="flex gap-1.5">
+                        <span class="w-2.5 h-2.5 rounded-full bg-yellow-500/30"></span>
+                        <span class="w-2.5 h-2.5 rounded-full bg-yellow-500"></span>
+                    </div>
+                </div>
+
+                <div class="p-6 flex-grow flex flex-col justify-between overflow-y-auto">
+                    <div>
+                        <div class="flex justify-between items-start mb-2">
+                            <div>
+                                <h4 class="font-bold text-white tracking-wide">Heurística Antiphishing</h4>
+                                <span class="text-[10px] font-mono text-slate-500">Defensive Security Simulator</span>
+                            </div>
+                            <span class="text-[10px] font-mono px-2 py-0.5 rounded bg-yellow-950/40 text-yellow-400 border border-yellow-500/20">RISK CONTROL</span>
+                        </div>
+                        <p class="text-xs text-slate-400 mb-4 leading-relaxed">
+                            A simulação heurística de mitigação de incidentes investiga links suspeitos para conter potenciais vetores de engenharia social direcionados à infraestrutura interna.
+                        </p>
+                    </div>
+
+                    <div class="bg-slate-900/60 p-4 rounded-xl border border-slate-800/80 mb-4 flex flex-col gap-3">
+                        <div class="text-xs font-mono text-slate-500 flex justify-between items-center">
+                            <span><i class="fa-solid fa-terminal text-yellow-400 mr-1.5"></i> COMA DE COMANDO / SCANNER DE LINK</span>
+                            <span class="text-[10px] text-slate-400">Insira URL suspeita</span>
+                        </div>
+                        <div class="flex gap-2">
+                            <input type="text" id="suspectUrl" placeholder="Ex: login-seguro-bancobrasil-atualize.com" 
+                                class="bg-slate-950 border border-slate-800 focus:border-yellow-500 focus:outline-none rounded px-3 py-1.5 text-xs font-mono text-slate-300 flex-grow placeholder:text-slate-700">
+                            <button onclick="analyzeUrl()" class="px-3 py-1.5 bg-yellow-500/20 hover:bg-yellow-500/30 border border-yellow-500/40 text-yellow-300 rounded font-bold text-xs font-mono transition-all">
+                                ANALISAR
+                            </button>
+                        </div>
+                        
+                        <div id="scanReport" class="hidden bg-slate-950 p-3 rounded border border-slate-800 font-mono text-xs flex flex-col gap-2 transition-all">
+                            <div class="flex justify-between items-center text-[10px] text-slate-500">
+                                <span>STATUS DO RELATÓRIO</span>
+                                <span id="reportMeta" class="text-emerald-400">Análise concluída</span>
+                            </div>
+                            <div id="reportContent" class="text-slate-300">
+                                </div>
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-3 text-xs">
+                        <div class="p-2.5 bg-slate-900/50 rounded border border-slate-800">
+                            <div class="font-bold text-yellow-500 mb-1">Abuse Reports</div>
+                            <p class="text-[10px] text-slate-400 leading-snug">Rastreamento de IPs de origem, registros WHOIS abusivos e encaminhamento estruturado para ISPs.</p>
+                        </div>
+                        <div class="p-2.5 bg-slate-900/50 rounded border border-slate-800">
+                            <div class="font-bold text-yellow-500 mb-1">Análise Forense</div>
+                            <p class="text-[10px] text-slate-400 leading-snug">Avaliação profunda de cabeçalhos de email suspeitos, assinaturas SPF, DKIM e logs de roteamento.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="border-t border-slate-800 bg-slate-950/80 py-6 px-4 mt-12 text-center text-xs font-mono text-slate-500">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-4">
+            <div>
+                &copy; 2026 | IAGO NICOLAS SANTOS SCHWARZ • LABORATÓRIO ACADÊMICO
+            </div>
+            <div class="flex gap-4 text-base">
+                <a href="https://github.com/IagoNicolasSantos" target="_blank" class="hover:text-cyan-400 transition-colors" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                <a href="https://www.linkedin.com/in/iago-nicolas-santos-7b2144382/" target="_blank" class="hover:text-cyan-400 transition-colors" title="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="mailto:iagonicolas4@gmail.com" class="hover:text-cyan-400 transition-colors" title="E-mail"><i class="fa-solid fa-envelope"></i></a>
+            </div>
+            <div>
+                "Isso não é apenas código; é a documentação ativa do meu processo."
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
